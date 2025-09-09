@@ -1,0 +1,1 @@
+Survivor Prototype v2.5 - Sprites Embedded\nAuto-generated manifest at sprites.json. Some animations are single-frame placeholders; update sprites.json to refine frames/durations.
